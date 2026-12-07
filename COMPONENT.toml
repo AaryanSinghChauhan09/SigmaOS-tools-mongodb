@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-mongodb"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools mongodb component"
 upstream = []
