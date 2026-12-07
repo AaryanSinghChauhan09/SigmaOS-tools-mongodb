@@ -87,7 +87,6 @@ mod tests {
     }
 }
 
-
 #[cfg(test)]
 mod mongodb_extra_tests {
     use super::*;
@@ -117,7 +116,10 @@ mod mongodb_extra_tests {
     fn test_mongodb_duplicate_insert_error_aaa() {
         // Arrange
         let mut col = MongoCollection::new("logs");
-        let doc = MongoDocument { id: "1".into(), fields: HashMap::new() };
+        let doc = MongoDocument {
+            id: "1".into(),
+            fields: HashMap::new(),
+        };
         col.insert_one(doc.clone()).unwrap();
         // Act
         let res = col.insert_one(doc);
