@@ -3,7 +3,7 @@
 //! MongoDB Document Store Engine for SigmaOS
 use std::collections::HashMap;
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
 pub struct MongoDocument {
     pub id: String,
     pub fields: HashMap<String, String>,
@@ -43,6 +43,19 @@ impl MongoCollection {
 
     pub fn count(&self) -> usize {
         self.docs.len()
+    }
+
+    /// Iterate all documents (unordered).
+    pub fn documents(&self) -> impl Iterator<Item = &MongoDocument> {
+        self.docs.values()
+    }
+
+    /// Rebuild a collection from persisted documents.
+    pub fn load_documents(&mut self, docs: Vec<MongoDocument>) -> Result<(), &'static str> {
+        for d in docs {
+            self.insert_one(d)?;
+        }
+        Ok(())
     }
 }
 
