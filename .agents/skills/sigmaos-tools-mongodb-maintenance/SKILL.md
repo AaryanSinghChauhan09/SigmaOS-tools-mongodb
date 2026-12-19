@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-mongodb-maintenance
-description: Maintain SigmaOS-tools-mongodb (system): tools mongodb component
+description: "Maintain SigmaOS-tools-mongodb (system): tools mongodb component"
 ---
 
 # SigmaOS-tools-mongodb Maintenance & Parity Skill
