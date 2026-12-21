@@ -3,7 +3,7 @@ name = "SigmaOS-tools-mongodb"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools mongodb component"
+description = "MongoDB Document Store Engine for SigmaOS"
 upstream = []
 
 [contract]

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools mongodb component
+- **Description:** MongoDB Document Store Engine for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-mongodb` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
