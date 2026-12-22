@@ -4,7 +4,7 @@ tools mongodb component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-mongodb`
 - **Maturity:** Implemented
 - **Language:** rust
 
