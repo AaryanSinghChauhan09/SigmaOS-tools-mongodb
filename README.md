@@ -1,6 +1,6 @@
 # SigmaOS-tools-mongodb
 
-- **Description:** tools mongodb component
+- **Description:** MongoDB Document Store Engine for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~303 non-empty LOC
 - **Tests:** `tests/` present
