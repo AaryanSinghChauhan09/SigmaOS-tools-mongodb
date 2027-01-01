@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: MongoDB Document Store Engine for SigmaOS
- MongoDB Document Store Engine for SigmaOS
+ SigmaOS component: MongoDB Document Store Engine for SigmaOS
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
