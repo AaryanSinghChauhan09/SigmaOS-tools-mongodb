@@ -1,6 +1,7 @@
 ## SigmaOS-tools-mongodb
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-mongodb — Development Plan
 - [tools-mongodb_Wiki](tools-mongodb_Wiki.md) — SigmaOS-tools-mongodb Component Wiki
 
 ## Fleet
