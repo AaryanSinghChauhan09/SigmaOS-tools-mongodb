@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-tools-mongodb"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-tools-mongodb" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_tools_mongodb" \
         "${STAGE}/usr/bin/sigmaos-tools-mongodb"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-tools-mongodb/copyright"
